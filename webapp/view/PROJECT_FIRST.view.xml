@@ -1,0 +1,41 @@
+<mvc:View controllerName="projectfirst.controller.PROJECT_FIRST"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+    <Table items="{ProductModel>/ProductCollection}" growing="true" growingThreshold="5">
+        <columns>
+            <Column>
+            <Text text="ProductId"></Text>
+            <!-- <footer>
+            <Text text="Empid Info"></Text>
+            </footer> -->
+            </Column>
+            <Column>
+            <Text text="Name"></Text>
+            </Column>
+            <Column>
+            <Text text="SupplierName"></Text>
+            </Column>
+            <Column>
+            <Text text="DateOfSale"></Text>
+            </Column>
+            <Column>
+            <Text text="Quantity"></Text>
+            </Column>
+        </columns>
+                <items>
+                    <ColumnListItem>
+                            <cells>
+                                <Text text="{ProductModel>ProductId}"/>
+                                <Text text="{ProductModel>Name}"/>
+                                <Text text="{ProductModel>SupplierName}"/>
+                                <Text text="{ProductModel>DateOfSale}"/>
+                                <Text text="{ProductModel>Quantity}"/>
+                            </cells>
+                    </ColumnListItem>
+                </items>
+    </Table>
+    </content>
+    </Page>
+</mvc:View>
